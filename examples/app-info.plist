@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Build</key>
+	<integer>223</integer>
+	<key>CFBundleName</key>
+	<string>PlistForge Demo</string>
+	<key>CFBundleVersion</key>
+	<string>1.0</string>
+	<key>IconData</key>
+	<data>
+		iVBORw0KGgo=
+	</data>
+	<key>Languages</key>
+	<array>
+		<string>en</string>
+		<string>ur</string>
+		<string>tr</string>
+	</array>
+	<key>Owner</key>
+	<dict>
+		<key>CF$UID</key>
+		<integer>42</integer>
+	</dict>
+	<key>Rating</key>
+	<real>4.75</real>
+	<key>Released</key>
+	<date>2026-12-26T19:00:00Z</date>
+	<key>Settings</key>
+	<dict>
+		<key>Endpoints</key>
+		<array>
+			<string>a.example</string>
+			<string>b.example</string>
+		</array>
+		<key>Retries</key>
+		<integer>3</integer>
+		<key>Theme</key>
+		<string>dark</string>
+	</dict>
+	<key>Signed</key>
+	<true/>
+</dict>
+</plist>
